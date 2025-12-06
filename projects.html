@@ -6,11 +6,11 @@
     <link rel="stylesheet" href="/src/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
-    <title>Plumbing It Fine - Geyser Replacement</title>
+    <title>Geo Force Group - Projects</title>
   </head>
   <body>
     
-   <!-- NAV BAR -->
+ <!-- NAV BAR -->
   <section class="main-menu sticky top-0 z-[1000] bg-white shadow-md">
      <!-- TOP SOCIAL BAR -->
     <div class="top-social-bar hidden lg:flex justify-end items-start w-full px-[73px] py-2 bg-blue">
@@ -22,11 +22,11 @@
       </div>
     </div>
     <nav class="navbar">
-    <div class="nav-section flex items-center justify-between w-full mx-auto px-8">
+    <div class="nav-section flex items-center justify-between md:justify-evenly w-full mx-auto px-8">
        <!-- LOGO -->
        <div class=" logo py-2">
            <a href="/">
-               <img src="images/plumbing_logo.svg" alt="Logo" width="400" height="200">
+               <img src="images/geoforce_logo.svg" alt="Logo" width="400" height="200">
            </a>
        </div>
        <!-- HAMBURGER BUTTON VISIBLE ONLY ON MOBILE -->
@@ -37,7 +37,7 @@
         </btn>
     
      <!-- MENU ITEMS (HIDDEN ON MOBILE, VISIBLE ON DESKTOP) -->
-                <div class="hidden lg:flex items-center gap-10 ml-auto mr-10 font-montserrat-light text-gray-500 text-base">
+                <div class="hidden lg:flex items-center gap-16 ml-auto mr-10 font-montserrat-light text-gray-500 text-xl">
                   <ul class="flex items-center uppercase space-x-6">
                     <li class="menu-items hover:text-green transition-colors duration-200">
                       <a href="/">Home</a>
@@ -49,13 +49,7 @@
                       <a href="/services.html">Services</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/our-team.html">References</a>
-                    </li>
-                    <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/responsible-investing.html">Promotions</a>
-                    </li>
-                    <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/insights.html">Insights</a>
+                      <a href="/projects.html">Projects</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
                       <a href="/contact.html">Contact</a>
@@ -68,7 +62,7 @@
               <!-- MOBILE MENU (HIDDEN BY DEFAULT) -->
               <div id="mobile_menu" class="w-full space-y-20 font-semibold font-montserrat-light text-lg z-10 text-black text-center py-6 pl-5 bg-white top-20 hidden">
               <ul class="space-y-8">
-                     <li class="menu-items hover:text-green transition-colors duration-200">
+                      <li class="menu-items hover:text-green transition-colors duration-200">
                       <a href="/">Home</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
@@ -78,13 +72,7 @@
                       <a href="/services.html">Services</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/our-team.html">References</a>
-                    </li>
-                    <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/responsible-investing.html">Promotions</a>
-                    </li>
-                    <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/insights.html">Insights</a>
+                      <a href="/projects.html">Projects</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
                       <a href="/contact.html">Contact</a>
@@ -102,29 +90,40 @@
     </picture>
     <!-- Text Content -->
     <div class="absolute inset-0 flex flex-col items-center justify-center text-blue-900 text-center px-4">
-      <h1 class="text-white text-2xl md:text-4xl leading-10 font-bold uppercase">Geyser Replacement</h1>
+      <h1 class="text-white text-2xl md:text-4xl leading-10 font-bold uppercase">Our Projects</h1>
     </div>
   </div>
 </section>
 
-<!-- SERVICES SECTION -->
- <section class="our-services py-28 bg-gray-200">
-   <div class="grid grid-cols-1 md:grid-cols-2 gap-14">
-    <div class="col-1">
-      <img src="images/geyser-installations.jpg" alt="Gyser Installation" class="w-full h-[500px] object-cover shadow-2xl">
+<!-- OUR PROJECTS -->
+ <section class="our-story-section my-10">
+  <div class="w-[98%] mx-auto">
+    <div class="our-story">
+      <h2 class="text-4xl text-blue text-center uppercase font-bold pb-2">Projects wehave done</h2>
+      <h4 class="text-xl text-red pb-4 text-center">Highlighting our expertise across Mining, Engineering, and Land Survey Projects</h4>
     </div>
-    <div class="col-2">
-      <h2 class="text-2xl text-center text-gray-500 py-5">Lorem, ipsum dolor</h2>
-      <p class="text-base font-montserrat-extra-light pr-20 pb-6">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Est, consequuntur natus? Assumenda corporis recusandae officiis voluptatum dolores voluptatibus, consequuntur eius repellat, dolore pariatur eos tenetur facere nobis, aperiam necessitatibus labore in tempore ad nostrum perferendis animi? Corporis cupiditate consequuntur adipisci Lorem ipsum dolor, sit amet consectetur adipisicing elit. Est,</p>
-      <button class="services-button">Get in touch</button>
-    </div>
-   </div>
+         <!-- Flickity HTML init -->
+<div class="project-carousel pt-8" data-flickity='{ "groupCells": false, "pageDots": false, "autoPlay": true, "wrapAround": true }'>
+  <div class="project-carousel-cell">
+    <img src="images/projects.jpg" alt="Projects">
+  </div>
+  <div class="project-carousel-cell">
+    <img src="images/projects.jpg" alt="Projects">
+  </div>
+  <div class="project-carousel-cell">
+    <img src="images/projects.jpg" alt="Projects">
+  </div>
+  <div class="project-carousel-cell">
+    <img src="images/projects.jpg" alt="Projects">
+  </div>
+</div>
+  </div>
  </section>
 
   <!-- COPYRIGHT FOOTER -->
-<section class="bottom-footer bg-darkGray text-white h-[80px] flex justify-center items-center">
+<section class="bottom-footer bg-blue text-white h-[80px] flex justify-center items-center">
   <div class="bottom-text text-center font-montserrat-extra-light text-[12px]">
-  &copy; Plumbing It Fine 2025 | Website Designed By <a href="https://powerof9.co.za" target="_blank" class="hover:underline">Power of 9</a> 
+  &copy; Geo Force Group 2025 | Website Designed By <a href="https://elntech.co.za" target="_blank" class="hover:underline">ELNTECH (pty) Ltd</a> 
   </div>
 </section>
     <script src="https://code.jquery.com/jquery-3.6.1.min.js"

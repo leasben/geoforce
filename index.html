@@ -6,7 +6,7 @@
     <link rel="stylesheet" href="/src/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
-    <title>Plumbing It Fine - Home</title>
+    <title>Geo Force Group - Home</title>
   </head>
   <body>
     
@@ -22,11 +22,11 @@
       </div>
     </div>
     <nav class="navbar">
-    <div class="nav-section flex items-center justify-between w-full mx-auto px-8">
+    <div class="nav-section flex items-center justify-between md:justify-evenly w-full mx-auto px-8">
        <!-- LOGO -->
        <div class=" logo py-2">
            <a href="/">
-               <img src="images/plumbing_logo.svg" alt="Logo" width="400" height="200">
+               <img src="images/geoforce_logo.svg" alt="Logo" width="400" height="200">
            </a>
        </div>
        <!-- HAMBURGER BUTTON VISIBLE ONLY ON MOBILE -->
@@ -37,7 +37,7 @@
         </btn>
     
      <!-- MENU ITEMS (HIDDEN ON MOBILE, VISIBLE ON DESKTOP) -->
-                <div class="hidden lg:flex items-center gap-10 ml-auto mr-10 font-montserrat-light text-gray-500 text-base">
+                <div class="hidden lg:flex items-center gap-16 ml-auto mr-10 font-montserrat-light text-gray-500 text-xl">
                   <ul class="flex items-center uppercase space-x-6">
                     <li class="menu-items hover:text-green transition-colors duration-200">
                       <a href="/">Home</a>
@@ -49,13 +49,7 @@
                       <a href="/services.html">Services</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/our-team.html">References</a>
-                    </li>
-                    <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/responsible-investing.html">Promotions</a>
-                    </li>
-                    <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/insights.html">Insights</a>
+                      <a href="/projects.html">Projects</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
                       <a href="/contact.html">Contact</a>
@@ -68,7 +62,7 @@
               <!-- MOBILE MENU (HIDDEN BY DEFAULT) -->
               <div id="mobile_menu" class="w-full space-y-20 font-semibold font-montserrat-light text-lg z-10 text-black text-center py-6 pl-5 bg-white top-20 hidden">
               <ul class="space-y-8">
-                     <li class="menu-items hover:text-green transition-colors duration-200">
+                      <li class="menu-items hover:text-green transition-colors duration-200">
                       <a href="/">Home</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
@@ -78,13 +72,7 @@
                       <a href="/services.html">Services</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/our-team.html">References</a>
-                    </li>
-                    <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/responsible-investing.html">Promotions</a>
-                    </li>
-                    <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/insights.html">Insights</a>
+                      <a href="/projects.html">Projects</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
                       <a href="/contact.html">Contact</a>
@@ -144,191 +132,119 @@
 <!-- About Section Redesign -->
 <section class="py-20">
   <div class="w-[98%] mx-auto">
-   <div class="about-heading"><h2 class="text-4xl text-center uppercase font-bold text-gray-400">About</h2></div> 
+   <div class="about-heading"><h2 class="text-4xl text-center uppercase font-bold text-blue">About GeoForce Group</h2></div> 
    <div class="about-copy px-8 lg:px-20">
-    <p class="text-base text-center pt-12">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta illo et fugit, consequatur quisquam nobis necessitatibus aspernatur harum cumque soluta neque optio placeat perspiciatis sit ea sint voluptas enim officiis delectus itaque nisi quos. Saepe dicta harum non amet ut.</p>
+    <p class="text-base text-center pt-12 font-montserrat-light leading-7">We are a team of qualified professionals with extensive expertise in Land Surveying, Mining Surveying, and Construction Surveying. With a strong foundation in accuracy, compliance, and modern surveying technologies, we deliver reliable data that empowers our clients to make informed decisions. Our strength lies in our people — a dedicated team committed to precision, professionalism, and exceptional service. From small residential projects to large-scale commercial and mining developments, we focus on delivering results that are accurate, efficient, and tailored to your project needs.</p>
   <button class="read-more-button flex mx-auto mt-3 mb-9">
        Read More<div class="arrow-wrapper"><div class="arrow"></div></div>
 </button>
-  </div> 
-    
-   <div class="about-circles flex flex-row justify-evenly items-center flex-wrap w-full gap-12">
-      <div class="free-quote">
-        <a href="#"><img src="images/freequote.svg" alt="Quote" class="scale-110 transition-all duration-300 hover:scale-100 w-48 h-48"></a> 
-      </div>
-      <div class="24hr-emergency">
-        <a href="#"><img src="images/24hr_emergency_service.svg" alt="24HR Emergency" class="scale-110 transition-all duration-300 hover:scale-100 w-48 h-48"></a> 
-      </div>
-     <div class="accredited">
-      <a href="#"><img src="images/accredited.svg" alt="Accredited" class="scale-110 transition-all duration-300 hover:scale-100 w-48 h-48"></a>
-    </div>
-    </div>
+  </div>
   </div>
 </section>
 
 <!-- About Background Banner -->
  <section>
-   <div class="about-banner bg-no-repeat bg-cover bg-center w-full h-[500px]" style="background-image:url('/images/about-bottom-banner.jpg')"></div>
+   <div class="about-banner bg-no-repeat bg-cover bg-center w-full h-[500px]" style="background-image:url('/images/land-surveyors-home.jpg')"></div>
   </section>
 
   <!-- Services GRID -->
-   <section class="bg-gray-100 py-20">
-    <div class="w-[98%] mx-auto px-12 lg:px-24">
-   <div class="about-heading">
-    <h2 class="text-4xl text-center uppercase font-bold text-gray-400 pb-10">Services</h2></div> 
-   
-    <div class="service-circles flex flex-wrap items-center justify-evenly flex-row w-full gap-12">
-      <div class="free-quote">
-        <a href="#"><img src="images/freequote.svg" alt="Quote" class="scale-110 transition-all duration-300 hover:scale-100 w-48 h-48"></a> 
-      </div>
-      <div class="24hr-emergency">
-        <a href="#"><img src="images/24hr_emergency_service.svg" alt="24HR Emergency" class="scale-110 transition-all duration-300 hover:scale-100 w-48 h-48"></a> 
-      </div>
-      <div class="24hr-emergency">
-        <a href="#"><img src="images/24hr_emergency_service.svg" alt="24HR Emergency" class="scale-110 transition-all duration-300 hover:scale-100 w-48 h-48"></a> 
-      </div>
-     <div class="accredited">
-      <a href="#"><img src="images/accredited.svg" alt="Accredited" class="scale-110 transition-all duration-300 hover:scale-100 w-48 h-48"></a>
+  <section class="bg-gray-100 py-20">
+  <div class="w-[98%] mx-auto px-12 lg:px-24">
+    <div class="about-heading">
+      <h2 class="text-4xl text-center uppercase font-bold text-blue pb-10">Services</h2>
     </div>
-     <div class="accredited">
-      <a href="#"><img src="images/accredited.svg" alt="Accredited" class="scale-110 transition-all duration-300 hover:scale-100 w-48 h-48"></a>
+    <!-- Services Grid -->
+    <div class="flex flex-wrap justify-evenly gap-8">
+
+      <!-- Service Card 1 -->
+      <div class="flex flex-col items-center text-center p-8 md:w-1/3 w-full md:max-w-sm max-w-lg bg-white rounded-2xl shadow-2xl">
+        <div class="mb-4 text-blue-600">
+          <!-- SVG icon -->
+          <svg class="w-12 h-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 12h18" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6 6h.01M6 18h.01M12 6h.01M12 18h.01M18 6h.01M18 18h.01" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <h3 class="text-xl text-blue font-semibold mb-2">Mining Surveying</h3>
+        <p class="text-base text-center font-montserrat-light leading-7">
+         Successful mining projects require a combination of technical and managerial expertise. Our unbiased approach ensures that all survey data is captured with precision, consistency, and total transparency.
+        </p>
+      </div>
+
+      <!-- Service Card 2 -->
+      <div class="flex flex-col items-center text-center p-8 md:w-1/3 w-full md:max-w-sm max-w-lg bg-white rounded-2xl shadow-2xl">
+        <div class="mb-4 text-blue-600">
+          <svg class="w-12 h-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2v6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M5 12l7-5 7 5v6a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-6z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <h3 class="text-xl text-blue font-semibold mb-2">Engineering Survey</h3>
+        <p class="text-base text-center font-montserrat-light leading-7">
+          Two of our areas of specialty at Geo Force Group are roadway engineering, also known as highway engineering, and traffic engineering. Through our expertise we assist clients in planning, designing, and implementing safe and efficient transportation systems. 
+        </p>
+      </div>
+
+      <!-- Service Card 3 -->
+      <div class="flex flex-col items-center text-center p-8 md:w-1/3 w-full md:max-w-sm max-w-lg bg-white rounded-2xl shadow-2xl">
+        <div class="mb-4 text-blue-600">
+          <svg class="w-12 h-12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 21h18" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M5 21V10l7-6 7 6v11" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M9 21V12h6v9" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <h3 class="text-xl font-semibold mb-2 text-blue">Design & Construction</h3>
+        <p class="text-base text-center font-montserrat-light leading-7">
+          Our engineers have the experience and capacity to fast track the survey process for any Mining, Engineering, and Land survey project. With a strong focus on accuracy and efficiency, we provide detailed design surveys, construction set-outs, and progress monitoring to support every stage of your development.
+        </p>
+      </div>
+
+      <!-- Copy the card above to add more services -->
     </div>
+    <div class="flex mx-auto mt-8 w-52">
+        <a class="services-btn" href="#">Learn More</a>
     </div>
+
   </div>
-   </section>
+</section>
 
-<!--Services Background Banner -->
- <section>
-   <div class="services-banner bg-no-repeat bg-cover bg-center w-full h-[500px]" style="background-image:url('/images/services-background-banner.jpg')"></div>
-  </section>
-
-  <!-- References Section -->
-<section class="py-20">
+  <!-- Projects Section -->
+<section class="py-20 projects">
   <div class="w-[98%] mx-auto">
-   <div class="reference-heading"><h2 class="text-4xl text-center uppercase font-bold text-gray-400">References</h2></div> 
-   <div class="reference-carousel px-10 pt-5 lg:px-24" data-flickity='{ "groupCells": 1, "autoPlay": true, "wrapAround": true }'>
+   <div class="reference-heading"><h2 class="text-4xl text-center uppercase font-bold text-blue">No Project Too Big or Too Small</h2></div> 
+      <div class="grid grid-cols-1 md:grid-cols-3 justify-items-center lg:px-28 gap-10 py-10">
+      <div class="flex flex-col items-center justify-center w-80 h-80 md:w-56 md:h-56 rounded-full border-4 border-blue text-white shadow-2xl transition transform delay-150 hover:scale-110">
+        <h2 class="text-3xl md:text-xl font-semibold">Happy Clients</h2>
+        <p class="text-3xl md:text-2xl font-bold">50+</p>
+      </div>
 
-  <div class="reference-carousel-cell w-96 min-h-[600px] py-10 flex flex-col justify-start">
-    <h2 class="text-center text-xl text-white">John Doe</h2>
-    <p class="text-base px-5 text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consectetur in accusantium delectus magni molestiae consequatur dicta. Vel nemo distinctio dignissimos voluptatibus deserunt! Provident optio praesentium nostrum libero eos atque, adipisci at suscipit quidem quibusdam architecto blanditiis mollitia minus explicabo fugit impedit nobis dignissimos corporis maxime ad asperiores minima officia sunt!quibusdam architecto blanditiis mollitia minus explicabo fugit impedit nobis dignissimos corporis maxime ad asperiores minima officia sunt! </p>
-  </div>
+      <div class="flex flex-col items-center justify-center w-80 h-80 md:w-56 md:h-56 rounded-full border-4 border-blue text-white shadow-2xl transition transform delay-150 hover:scale-110">
+        <h2 class=" text-3xl md:text-xl font-semibold">Completed Projects</h2>
+        <p class=" text-3xl md:text-2xl font-bold">10+</p>
+      </div>
 
-  <div class="reference-carousel-cell w-96 min-h-[600px] py-10 flex flex-col justify-start">
-    <h2 class="text-center text-xl text-white">John Doe</h2>
-    <p class="text-base px-5 text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consectetur in accusantium delectus magni molestiae consequatur dicta. Vel nemo distinctio dignissimos voluptatibus deserunt! Provident optio praesentium nostrum libero eos atque, adipisci at suscipit quidem quibusdam architecto blanditiis mollitia minus explicabo fugit impedit nobis dignissimos corporis maxime ad asperiores minima officia sunt!quibusdam architecto blanditiis mollitia minus explicabo fugit impedit nobis dignissimos corporis maxime ad asperiores minima officia sunt! </p>
-  </div>
+      <div class="flex flex-col items-center justify-center w-80 h-80 md:w-56 md:h-56 rounded-full border-4 border-blue text-white shadow-2xl transition transform delay-150 hover:scale-110">
+        <h2 class="text-3xl md:text-xl font-semibold">Industries Served</h2>
+        <p class="text-3xl md:text-2xl font-bold">10+</p>
+      </div>
+    </div>
 
-  <div class="reference-carousel-cell w-96 min-h-[600px] py-10 flex flex-col justify-start">
-    <h2 class="text-center text-xl text-white">John Doe</h2>
-    <p class="text-base px-5 text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consectetur in accusantium delectus magni molestiae consequatur dicta. Vel nemo distinctio dignissimos voluptatibus deserunt! Provident optio praesentium nostrum libero eos atque, adipisci at suscipit quidem quibusdam architecto blanditiis mollitia minus explicabo fugit impedit nobis dignissimos corporis maxime ad asperiores minima officia sunt!quibusdam architecto blanditiis mollitia minus explicabo fugit impedit </p>
-  </div>
-
-  <div class="reference-carousel-cell w-96 min-h-[600px] py-10 flex flex-col justify-start">
-    <h2 class="text-center text-xl text-white">John Doe</h2>
-    <p class="text-base px-5 text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consectetur in accusantium delectus magni molestiae consequatur dicta. Vel nemo distinctio dignissimos voluptatibus deserunt! Provident optio praesentium nostrum libero eos atque, adipisci at suscipit quidem quibusdam architecto blanditiis mollitia minus explicabo fugit impedit nobis dignissimos corporis maxime ad asperiores minima officia sunt!quibusdam architecto blanditiis mollitia minus explicabo fugit impedit nobis dignissimos corporis maxime ad asperiores minima officia sunt! </p>
-  </div>
-
-  <div class="reference-carousel-cell w-96 min-h-[600px] py-10 flex flex-col justify-start">
-    <h2 class="text-center text-xl text-white">John Doe</h2>
-    <p class="text-base px-5 text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consectetur in accusantium delectus magni molestiae consequatur dicta. </p>
-  </div>
-
-</div>
   </div>
 </section>
 
 <!-- Reference Banner -->
  <section>
-   <div class="about-banner bg-no-repeat bg-cover bg-center w-full h-[500px]" style="background-image:url('/images/about-bottom-banner.jpg')"></div>
+   <div class="about-banner bg-no-repeat bg-cover bg-center w-full h-[500px]" style="background-image:url('/images/projects-banner.jpg')"></div>
   </section>
 
-  <!-- Promotions Section -->
-<section class="py-20">
-  <div class="w-[98%] mx-auto">
-   <div class="about-heading"><h2 class="text-4xl text-center uppercase font-bold text-gray-400 pb-3">Promotions</h2></div> 
-    <div class="grid grid-cols-1 md:grid-cols-2 justify-items-center gap-12 px-8 lg:px-28">
-      <div class="reference-image order-2 md:order-1 w-full h-[480px] flex items-center justify-center">
-        <img src="images/reference-banner.jpg" alt="" class="max-w-full max-h-full object-cover rounded-md shadow-none transition-shadow duration-300 cursor-pointer hover:shadow-lg hover:shadow-gray-400">
-      </div>
-      <div class="copy-section flex flex-col justify-center order-1 md:order-2">
-        <h2 class="text-4xl text-blue pb-3">Lorem ipsum dolor sit.</h2>
-        <p class="text-base">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis quae labore provident ex voluptas soluta ratione voluptatibus, ipsam et dolorum cumque harum distinctio! Veritatis porro cumque aspernatur, impedit, quasi possimus alias nihil exercitationem itaque magnam, natus vitae nulla illum mollitia!</p>
-        <button class="animated-button w-36 my-4"><span>Read More</span><span></span></button>
-      </div>
-    </div>
-  </div>
-</section>
-
-  <!-- News Section -->
-<section>
-  <div class="w-[98%] mx-auto">
-   <div class="about-heading">
-    <h2 class="text-4xl text-center uppercase font-bold text-gray-400">News</h2>
-  </div> 
-   <div class="grid grid-cols-1 md:grid-cols-2 gap-10 py-10 px-5 lg:px-16 justify-items-center">
-
-    <div class="col-1 flex flex-wrap md:flex-nowrap items-center justify-center gap-8">
-      <div class="news-image flex items-center justify-center w-full md:w-48 h-48">
-        <img src="images/get-in-touch.jpg" alt="" class="max-w-full max-h-full object-cover">
-      </div>
-      <div class="news-copy">
-        <h3 class="text-xl">News-1</h3>
-        <p class="text-base">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, eius.</p>
-        <div class="button">
-          <button class="btn"> Read More</button>
-        </div>
-      </div>
-    </div>
-
-        <div class="col-2 flex flex-wrap md:flex-nowrap items-center justify-center gap-8">
-      <div class="news-image flex items-center justify-center w-full md:w-48 h-48">
-        <img src="images/get-in-touch.jpg" alt="" class="max-w-full max-h-full object-cover">
-      </div>
-      <div class="news-copy">
-        <h3 class="text-xl">News-2</h3>
-        <p class="text-base">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, eius.</p>
-        <div class="button">
-          <button class="btn"> Read More</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-1 flex flex-wrap md:flex-nowrap items-center justify-center gap-8">
-      <div class="news-image flex items-center justify-center w-full md:w-48 h-48">
-        <img src="images/get-in-touch.jpg" alt="" class="max-w-full max-h-full object-cover">
-      </div>
-      <div class="news-copy">
-        <h3 class="text-xl">News-3</h3>
-        <p class="text-base">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, eius.</p>
-        <div class="button">
-          <button class="btn font-montserrat-light"> Read More</button>
-        </div>
-      </div>
-    </div>
-
-    
-        <div class="col-2 flex flex-wrap md:flex-nowrap items-center justify-center gap-8">
-      <div class="news-image flex items-center justify-center w-full md:w-48 h-48">
-        <img src="images/get-in-touch.jpg" alt="" class="max-w-full max-h-full object-cover">
-      </div>
-      <div class="news-copy">
-        <h3 class="text-xl">News-4</h3>
-        <p class="text-base">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, eius.</p>
-        <div class="button">
-          <button class="btn"> Read More</button>
-        </div>
-      </div>
-    </div>
-        
-   </div>
-  </div>
-</section>
-
-
    <!-- COPYRIGHT FOOTER -->
-<section class="bottom-footer bg-darkGray text-white h-[80px] flex justify-center items-center">
+<section class="bottom-footer bg-blue text-white h-[80px] flex justify-center items-center">
   <div class="bottom-text text-center font-montserrat-extra-light text-[12px]">
-  &copy; Plumbing It Fine 2025 | Website Designed By <a href="https://powerof9.co.za" target="_blank" class="hover:underline">Power of 9</a> 
+  &copy; Geo Force Group 2025 | Website Designed By <a href="https://elntech.co.za" target="_blank" class="hover:underline">ELNTECH (pty) Ltd</a> 
   </div>
 </section>
     <script src="https://code.jquery.com/jquery-3.6.1.min.js"

@@ -6,11 +6,11 @@
     <link rel="stylesheet" href="/src/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
-    <title>Plumbing It Fine - Services</title>
+    <title>Geo Force Group - Services</title>
   </head>
   <body>
     
-   <!-- NAV BAR -->
+<!-- NAV BAR -->
   <section class="main-menu sticky top-0 z-[1000] bg-white shadow-md">
      <!-- TOP SOCIAL BAR -->
     <div class="top-social-bar hidden lg:flex justify-end items-start w-full px-[73px] py-2 bg-blue">
@@ -22,11 +22,11 @@
       </div>
     </div>
     <nav class="navbar">
-    <div class="nav-section flex items-center justify-between w-full mx-auto px-8">
+    <div class="nav-section flex items-center justify-between md:justify-evenly w-full mx-auto px-8">
        <!-- LOGO -->
        <div class=" logo py-2">
            <a href="/">
-               <img src="images/plumbing_logo.svg" alt="Logo" width="400" height="200">
+               <img src="images/geoforce_logo.svg" alt="Logo" width="400" height="200">
            </a>
        </div>
        <!-- HAMBURGER BUTTON VISIBLE ONLY ON MOBILE -->
@@ -37,7 +37,7 @@
         </btn>
     
      <!-- MENU ITEMS (HIDDEN ON MOBILE, VISIBLE ON DESKTOP) -->
-                <div class="hidden lg:flex items-center gap-10 ml-auto mr-10 font-montserrat-light text-gray-500 text-base">
+                <div class="hidden lg:flex items-center gap-16 ml-auto mr-10 font-montserrat-light text-gray-500 text-xl">
                   <ul class="flex items-center uppercase space-x-6">
                     <li class="menu-items hover:text-green transition-colors duration-200">
                       <a href="/">Home</a>
@@ -49,13 +49,7 @@
                       <a href="/services.html">Services</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/our-team.html">References</a>
-                    </li>
-                    <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/responsible-investing.html">Promotions</a>
-                    </li>
-                    <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/insights.html">Insights</a>
+                      <a href="/projects.html">Projects</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
                       <a href="/contact.html">Contact</a>
@@ -68,7 +62,7 @@
               <!-- MOBILE MENU (HIDDEN BY DEFAULT) -->
               <div id="mobile_menu" class="w-full space-y-20 font-semibold font-montserrat-light text-lg z-10 text-black text-center py-6 pl-5 bg-white top-20 hidden">
               <ul class="space-y-8">
-                     <li class="menu-items hover:text-green transition-colors duration-200">
+                      <li class="menu-items hover:text-green transition-colors duration-200">
                       <a href="/">Home</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
@@ -78,13 +72,7 @@
                       <a href="/services.html">Services</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/our-team.html">References</a>
-                    </li>
-                    <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/responsible-investing.html">Promotions</a>
-                    </li>
-                    <li class="menu-items hover:text-green transition-colors duration-200">
-                      <a href="/insights.html">Insights</a>
+                      <a href="/projects.html">Projects</a>
                     </li>
                     <li class="menu-items hover:text-green transition-colors duration-200">
                       <a href="/contact.html">Contact</a>
@@ -108,98 +96,45 @@
 </section>
 
 <!-- SERVICES SECTION -->
- <section class="our-services">
+ <section class="our-services my-10">
   <div class="w-[98%] mx-auto">
-    <div class="services-title  px-8 md:pl-16 md:pr-40">
-      <h2 class="text-4xl uppercase font-bold text-gray-400 py-8">Our Services</h2>
-      <p class="pb-8 text-base font-montserrat-light">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Officia ratione atque fugit qui asperiores quis? Eveniet, neque ab, veniam ipsam adipisci fuga facere libero alias fugiat aperiam asperiores Lorem, ipsum dolor sit amet consectetur adipisicing elit. Officia ratione atque fugit qui asperiores quis? Eveniet, neque ab, veniam ipsam adipisci fuga facere libero alias fugiat aperiam asperioredoloremque? Quis.</p>
-    </div>
+    <div class="services-title px-10 lg:px-20">
+      <h2 class="text-4xl uppercase font-bold text-blue">Our Services</h2>
+      <h3 class="text-xl text-red py-6">Two of our areas of specialty at Geo Force Group are roadway engineering, also known as Highway Engineering and Traffic Engineering. We are also experts in Engineering Surveys, Mining Surveys, and Design & Construct</h3>
    
-  <div class="flex flex-wrap gap-6 px-4 justify-center pb-8">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pt-8">
     <!-- CARD -->
-    <div class="relative h-[350px] rounded-lg overflow-hidden group cursor-pointer w-full md:w-1/3 md:max-w-[400px]">
-      <img src="images/services.jpg"
-           class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-      <!-- Overlay gradient -->
-      <div class="absolute inset-0 bg-gradient-to-b to-transparent from-blue/70"></div>
-      <!-- Heading -->
-      <h3 class="absolute top-4 left-4 text-white font-bold text-lg tracking-wide">
-        GEYSER REPLACEMENT
-      </h3>
-      <!-- Button -->
-       <button class="absolute bottom-6 left-1/2 -translate-x-1/2 bg-white text-blue font-semibold px-6 py-2 rounded-full shadow-md hover:bg-blue hover:text-white">
-       <a href=""> VIEW</a>
-      </button>
-    </div>
+   <div class="card1 border-[1px] rounded border-blue py-5 shadow-xl">
+    <img src="images/engineering-survey.jpg" alt="Engineering Surveys" class="w-64 h-64 object-cover flex mx-auto rounded-full scale-110 transition-all duration-300 hover:scale-100">
+    <h2 class="text-blue text-2xl text-center py-5">Engineering Surveys</h2>
+    <p class="text-base font-montserrat-light px-4">Two of our areas of specialty at Geo Force Group are roadway engineering, also known as highway engineering and traffic engineering. Through our expertise as roadway or highway engineers, we design the way that roads intersect and merge with one another while considering their horizontal and vertical alignment. Through our specialty as engineers, we take steps to improve the flow of traffic on the roads. For example, we assess the capacities of different lanes and provide possible solutions, including sensors to gauge flow and automated guidance systems.</p>
+   <button class="serviceBttn w-36 mx-auto flex items-center justify-center mt-5 uppercase"> get in touch</button>
+   </div>
     <!-- CARD -->
-     <div class="relative h-[350px] rounded-lg overflow-hidden group cursor-pointer w-full md:w-1/3 md:max-w-[400px]">
-      <img src="images/services-2.jpg"
-           class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-      <!-- Overlay gradient -->
-      <div class="absolute inset-0 bg-gradient-to-b to-transparent from-blue/70"></div>
-      <!-- Heading -->
-      <h3 class="absolute top-4 left-4 text-white font-bold text-lg tracking-wide">
-        GEYSER REPLACEMENT
-      </h3>
-      <!-- Button -->
-      <button class="absolute bottom-6 left-1/2 -translate-x-1/2 bg-white text-blue font-semibold px-6 py-2 rounded-full shadow-md hover:bg-blue hover:text-white">
-        <a href=""> VIEW</a>
-      </button>
-    </div>
+       <div class="card1 border-[1px] rounded border-blue py-5 shadow-xl">
+    <img src="images/mining-survey.jpg" alt="Engineering Surveys" class="w-64 h-64 object-cover flex mx-auto rounded-full scale-110 transition-all duration-300 hover:scale-100">
+    <h2 class="text-blue text-2xl text-center py-5">Mining Surveys</h2>
+    <p class="text-base font-montserrat-light px-4">Successful mining projects require a combination of technical and managerial expertise. Our unbiased advice to clients is based on our extensive knowledge and our comprehensive practical experience. Having a global, internal network of multidisciplinary specialists enables us to fill gaps between specialty fields, reduce risks to clients, and produce solid, practical mine plans. Our experience with all types of mining projects on every continent, from resource estimation through to mine decommissioning, ensures innovative, cost-effective, and environmentally acceptable solutions.</p>
+     <button class="serviceBttn w-36 mx-auto flex items-center justify-center mt-5 uppercase"> get in touch</button>
+   </div>
     <!-- CARD -->
-     <div class="relative h-[350px] rounded-lg overflow-hidden group cursor-pointer w-full md:w-1/3 md:max-w-[400px]">
-      <img src="images/services-3.jpg"
-           class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-      <!-- Overlay gradient -->
-      <div class="absolute inset-0 bg-gradient-to-b to-transparent from-blue/70"></div>
-      <!-- Heading -->
-      <h3 class="absolute top-4 left-4 text-white font-bold text-lg tracking-wide">
-        GEYSER REPLACEMENT
-      </h3>
-      <!-- Button -->
-      <button class="absolute bottom-6 left-1/2 -translate-x-1/2 bg-white text-blue font-semibold px-6 py-2 rounded-full shadow-md hover:bg-blue hover:text-white">
-        <a href=""> VIEW</a>
-      </button>
-    </div>
-    <!-- CARD -->
-     <div class="relative h-[350px] rounded-lg overflow-hidden group cursor-pointer w-full md:w-1/3 md:max-w-[400px]">
-      <img src="images/services.jpg"
-           class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-      <!-- Overlay gradient -->
-      <div class="absolute inset-0 bg-gradient-to-b to-transparent from-blue/70"></div>
-      <!-- Heading -->
-      <h3 class="absolute top-4 left-4 text-white font-bold text-lg tracking-wide">
-        GEYSER REPLACEMENT
-      </h3>
-      <!-- Button -->
-     <button class="absolute bottom-6 left-1/2 -translate-x-1/2 bg-white text-blue font-semibold px-6 py-2 rounded-full shadow-md hover:bg-blue hover:text-white">
-        <a href=""> VIEW</a>
-      </button>
-    </div>
-    <!-- CARD -->
-     <div class="relative h-[350px] rounded-lg overflow-hidden group cursor-pointer w-full md:w-1/3 md:max-w-[400px]">
-      <img src="images/services-3.jpg"
-           class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-      <!-- Overlay gradient -->
-      <div class="absolute inset-0 bg-gradient-to-b to-transparent from-blue/70"></div>
-      <!-- Heading -->
-      <h3 class="absolute top-4 left-4 text-white font-bold text-lg tracking-wide">
-        GEYSER REPLACEMENT
-      </h3>
-      <!-- Button -->
-      <button class="absolute bottom-6 left-1/2 -translate-x-1/2 bg-white text-blue font-semibold px-6 py-2 rounded-full shadow-md hover:bg-blue hover:text-white">
-        <a href=""> VIEW</a>
-      </button>
-    </div>
-
-
+       <div class="card1 border-[1px] rounded border-blue py-5 shadow-xl">
+    <img src="images/design-construction.jpg" alt="Engineering Surveys" class="w-64 h-64 object-cover flex mx-auto rounded-full scale-110 transition-all duration-300 hover:scale-100">
+    <h2 class="text-blue text-2xl text-center py-5">Design & Construction</h2>
+    <p class="text-base font-montserrat-light px-4">Geo Force Group has a depth of expertise in Land, Mining, and Engineering projects. When coupled with Geo Force’s Group, we are a worthy partner in the Surveying industry. Our engineers have the experience and capacity to Fast-track the survey process for any Mining, Engineering, and Land survey project.
+Geo Force Group liaises with clients and stakeholders to provide specialized survey services, from optimal road layouts to efficient footing/foundation design. Our full design and construction capacity reduces project start-up times enabling the Geo Force Group crew to be on-site faster to meet client expectations</p>
+ <button class="serviceBttn w-36 mx-auto flex items-center justify-center mt-5 uppercase"> get in touch</button>
+   </div>
   </div>
+ 
+  </div>
+   
  </section>
 
-  <!-- COPYRIGHT FOOTER -->
-<section class="bottom-footer bg-darkGray text-white h-[80px] flex justify-center items-center">
+   <!-- COPYRIGHT FOOTER -->
+<section class="bottom-footer bg-blue text-white h-[80px] flex justify-center items-center">
   <div class="bottom-text text-center font-montserrat-extra-light text-[12px]">
-  &copy; Plumbing It Fine 2025 | Website Designed By <a href="https://powerof9.co.za" target="_blank" class="hover:underline">Power of 9</a> 
+  &copy; Geo Force Group 2025 | Website Designed By <a href="https://elntech.co.za" target="_blank" class="hover:underline">ELNTECH (pty) Ltd</a> 
   </div>
 </section>
     <script src="https://code.jquery.com/jquery-3.6.1.min.js"
